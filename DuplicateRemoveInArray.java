@@ -19,7 +19,7 @@ public class DuplicateRemoveInArray {
 					break;
 				}
 			}
-			if(!duplicate) {
+			if(duplicate==false) {
 				System.out.print(a[i]+" ");
 			}
 		}
