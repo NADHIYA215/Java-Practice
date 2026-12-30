@@ -1,8 +1,8 @@
 package oops;
-class student{
+class Student{
 	private int rollNumber;
 	private String name;
-	public void setData(int r,String n) {
+	public void set_Data(int r,String n) {
 		rollNumber=r;
 		name=n;
 	}
@@ -16,8 +16,8 @@ class student{
 public class set_data {
 
 	public static void main(String[] args) {
-		student s=new student();
-		s.setData(101,"Anu");
+		Student s=new Student();
+		s.set_Data(101,"Anu");
 		s.display();
 
 	}
